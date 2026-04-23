@@ -1,0 +1,11 @@
+.MovieItem {
+    width: 300px;
+    background-color: bisque;
+    cursor: pointer;
+    color:Grey;
+}
+
+.MovieItem:hover {
+    background-color: brown;
+    color: white;
+}
